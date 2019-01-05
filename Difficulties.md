@@ -4,6 +4,9 @@
 3. 理解 click-outside
 4. 按需引入 FontAwesome 或者 `iconfont` 的 Icon，减小体积
 5. Travis CI 使用
+> Github environment
+> Github Token
+
 6. package-lock.json 的作用以及机制
 7. Angular.js 提交规范
 
