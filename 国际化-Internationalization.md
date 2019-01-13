@@ -3,7 +3,7 @@
 2. 几种情况（JavaScript 代码）
    1. 第一天是周末
    ```js
-    var fistDay = 0; // 第一天是周末
+    var fistDay = 0; // 第一天是周一
     var daysOfWeek = ["Su", "Mo", "Tu", "We", "Th", "Fr", "Sa"];
    ```
 
